@@ -30,5 +30,14 @@ Simple Store Solutions INC. have designed a desktop software which will be acces
 
 ## Sprints
 
-Sprint#1:
-* [Sprint#1](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%231-Software-Design)
+**Sprint#1:**
+* [Sprint #1: Software Design](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%231-Software-Design)
+* [Sprint #1: Product Backlog](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%231:-Product-Backlog)
+* [Sprint #1: Unit Testing](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%231-Unit-Testing)
+* [Sprint #1: Sprint Retrospective](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%231:-Sprint-Retrospective)
+
+**Sprint#2:**
+* [Sprint #2: Software Design](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%232:-Software-Design)
+* [Sprint #2: Product Backlog](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%232:-Product-Backlog)
+* [Sprint #2: Unit Testing](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%232:-Unit-Testing)
+* [Sprint #2: Sprint Retrospective](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%232:-Sprint-Retrospective)
