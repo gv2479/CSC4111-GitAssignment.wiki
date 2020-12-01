@@ -28,4 +28,4 @@ Simple Store Solutions INC. have designed a desktop software which will be acces
   * Calculate and Display Gross Profit.
   * Calculate and Display Net Profit.
 
-  
+[Sprint#1](https://github.com/gv2479/CSC4111-GitAssignment/wiki/Sprint-%231-Software-Design)
